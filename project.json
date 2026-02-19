@@ -1,0 +1,43 @@
+{
+  "title": "prelit_01A_presil",
+  "date": "4/02/26",
+  "description": {},
+  "license": {
+    "es": "Esta obra está bajo una licencia de Creative Commons <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0\">BY-NC-SA<\/a>"
+  },
+  "meta_langs": [
+    "es"
+  ],
+  "mainFile": "prelit_03a_presil.jclic",
+  "cover": "project-cover.jpg",
+  "thumbnail": "project-thumb.jpg",
+  "activities": 15,
+  "mediaFiles": 19,
+  "totalSize": 607999,
+  "files": [
+    "13.png",
+    "cigarra-resized.jpg",
+    "cigarra.mp3",
+    "favicon.ico",
+    "icon-192.png",
+    "icon-72.png",
+    "imsmanifest.xml",
+    "index.html",
+    "libelula-resized.jpg",
+    "libelula.mp3",
+    "mariposa.jpg",
+    "mariposa.mp3",
+    "mosca-resized.jpg",
+    "mosca-resized1.jpg",
+    "mosca.mp3",
+    "mosquito-resized.jpg",
+    "mosquito.mp3",
+    "murcielago-resized.jpg",
+    "murcielago.mp3",
+    "prelit_03a_presil.jclic",
+    "prelit_03a_presil.jclic.js",
+    "project-cover.jpg",
+    "project-thumb.jpg",
+    "project.json"
+  ]
+}
